@@ -24,6 +24,7 @@ def miktarı_doğrulayın(birinci_birim):
         else:
             kullanici_para = int(input("Paranizi miktari girin:"))
     return kullanici_para
+print('merhaba')
 
 
 #فانكشن تحسب تصريف العمل
